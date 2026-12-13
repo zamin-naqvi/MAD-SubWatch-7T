@@ -6,13 +6,13 @@
     android:background="@color/bg">
 
     <ImageView
-        android:id="@+id/wave"
+        android:id="@+id/waveBottom"
         android:layout_width="match_parent"
         android:layout_height="200dp"
         android:layout_gravity="bottom"
         android:importantForAccessibility="no"
         android:scaleType="fitXY"
-        android:src="@drawable/bg_wave" />
+        android:src="@drawable/wave_bottom" />
 
     <View
         android:id="@+id/ring"

@@ -44,7 +44,7 @@ public class SplashActivity extends AppCompatActivity {
         View ring = findViewById(R.id.ring);
         TextView title = findViewById(R.id.splashTitle);
         TextView tagline = findViewById(R.id.splashTagline);
-        View wave = findViewById(R.id.wave);
+        View wave = findViewById(R.id.waveBottom);
 
         findViewById(R.id.splashRoot).setOnClickListener(v -> route());
 
@@ -95,11 +95,18 @@ public class SplashActivity extends AppCompatActivity {
         title.animate().alpha(1f).translationY(0).setStartDelay(200).setDuration(600).setInterpolator(Anim.EMPHASIZED).start();
         tagline.setTranslationY(Ui.dp(this, 16));
         tagline.animate().alpha(1f).translationY(0).setStartDelay(320).setDuration(600).setInterpolator(Anim.EMPHASIZED).start();
-        handler.postDelayed(this::route, 1400);
+        new Thread(() -> {
+            try {
+                Thread.sleep(1400);
+            } catch (InterruptedException e) {
+                return;
+            }
+            runOnUiThread(this::route);
+        }).start();
     }
 
     private void route() {
-        if (routed) return;
+        if (routed || isFinishing() || isDestroyed()) return;
         routed = true;
         Class<?> next;
         if (FirebaseAuth.getInstance().getCurrentUser() != null) next = MainActivity.class;
