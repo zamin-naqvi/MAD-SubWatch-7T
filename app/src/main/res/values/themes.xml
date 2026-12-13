@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.SubWatch" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ink</item>
+        <item name="colorOnPrimary">@color/surface</item>
+        <item name="colorPrimaryContainer">@color/line</item>
+        <item name="colorOnPrimaryContainer">@color/ink</item>
+        <item name="colorSecondary">@color/accent_teal</item>
+        <item name="colorOnSecondary">@color/surface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/ink_2</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorOutline">@color/line_strong</item>
+        <item name="colorError">@color/danger</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="fontFamily">@font/urbanist</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="materialSwitchStyle">@style/Widget.SubWatch.Switch</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.SubWatch.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.SubWatch.Dialog</item>
+        <item name="snackbarStyle">@style/Widget.SubWatch.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.SubWatch.SnackbarText</item>
+        <item name="snackbarButtonStyle">@style/Widget.SubWatch.SnackbarButton</item>
+        <item name="materialCalendarTheme">@style/ThemeOverlay.SubWatch.Calendar</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.SubWatch.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.SubWatch.Body</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.SubWatch.Label</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.SubWatch.Label</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.SubWatch.Headline</item>
+    </style>
+
+    <style name="Theme.SubWatch.Dark" parent="Theme.SubWatch">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.SubWatch.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_blank</item>
+        <item name="windowSplashScreenAnimationDuration">0</item>
+        <item name="postSplashScreenTheme">@style/Theme.SubWatch</item>
+    </style>
+
+    <style name="TextAppearance.SubWatch.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/urbanist</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.SubWatch.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/urbanist</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.SubWatch.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/urbanist</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">700</item>
+    </style>
+
+    <style name="ThemeOverlay.SubWatch.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.SubWatch.BottomSheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="enableEdgeToEdge">true</item>
+    </style>
+
+    <style name="Widget.SubWatch.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/surface</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.SubWatch.Sheet</item>
+    </style>
+
+    <style name="Shape.SubWatch.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">32dp</item>
+        <item name="cornerSizeTopRight">32dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.SubWatch.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/ink</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.SubWatch.Dialog</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Text.SubWatch.DialogTitle</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/Text.SubWatch.DialogBody</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.SubWatch.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.SubWatch.DialogButton.Muted</item>
+    </style>
+
+    <style name="Shape.SubWatch.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Text.SubWatch.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+
+    <style name="Text.SubWatch.DialogBody" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/ink_2</item>
+    </style>
+
+    <style name="Widget.SubWatch.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/danger</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.SubWatch.DialogButton.Muted">
+        <item name="android:textColor">@color/ink_2</item>
+    </style>
+
+    <style name="ThemeOverlay.SubWatch.Calendar" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/ink</item>
+        <item name="colorOnPrimary">@color/surface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+    </style>
+
+    <style name="Widget.SubWatch.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackTint">@color/switch_track</item>
+        <item name="trackDecorationTint">@android:color/transparent</item>
+        <item name="thumbIconTint">@color/ink</item>
+    </style>
+
+    <style name="Widget.SubWatch.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/ink</item>
+        <item name="shapeAppearance">@style/Shape.SubWatch.Pill</item>
+        <item name="android:layout_margin">16dp</item>
+    </style>
+
+    <style name="Shape.SubWatch.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Widget.SubWatch.SnackbarText" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textColor">@color/surface</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.SubWatch.SnackbarButton" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:textColor">@color/accent_yellow</item>
+    </style>
+</resources>

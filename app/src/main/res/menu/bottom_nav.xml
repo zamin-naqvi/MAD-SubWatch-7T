@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tab_home"
+        android:icon="@drawable/ph_house"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/tab_subs"
+        android:icon="@drawable/ph_cards"
+        android:title="@string/nav_subs" />
+    <item
+        android:id="@+id/tab_analytics"
+        android:icon="@drawable/ph_chart_pie_slice"
+        android:title="@string/nav_analytics" />
+    <item
+        android:id="@+id/tab_settings"
+        android:icon="@drawable/ph_gear_six"
+        android:title="@string/nav_settings" />
+</menu>

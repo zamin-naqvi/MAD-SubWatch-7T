@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="T" parent="">
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="T.Display">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textFontWeight">400</item>
+        <item name="android:lineSpacingMultiplier">1.05</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="T.Money">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="T.H1">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="T.H2">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+
+    <style name="T.Section">
+        <item name="android:textSize">19sp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+
+    <style name="T.Title">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+
+    <style name="T.Body">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textFontWeight">500</item>
+        <item name="android:textColor">@color/ink_2</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="T.Caption">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textFontWeight">500</item>
+        <item name="android:textColor">@color/ink_3</item>
+    </style>
+
+    <style name="T.Link">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textColor">@color/ink_3</item>
+    </style>
+
+    <style name="T.Chip">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+    <style name="Card">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+    <style name="Btn">
+        <item name="android:layout_height">58dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Btn.Dark">
+        <item name="android:background">@drawable/bg_btn_dark</item>
+        <item name="android:textColor">@color/surface</item>
+    </style>
+
+    <style name="Btn.Light">
+        <item name="android:background">@drawable/bg_btn_light</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+
+    <style name="Field">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:background">@drawable/bg_field</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:addStatesFromChildren">true</item>
+    </style>
+
+    <style name="FieldIcon">
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="tint">@color/ink_3</item>
+    </style>
+
+    <style name="FieldInput">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@null</item>
+        <item name="android:fontFamily">@font/urbanist</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textColorHint">@color/ink_3</item>
+        <item name="android:textCursorDrawable">@drawable/cursor</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:importantForAutofill">yes</item>
+    </style>
+
+    <style name="FieldLabel" parent="T">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:textColor">@color/ink_2</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+    </style>
+
+    <style name="FieldError" parent="T">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textColor">@color/danger</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="GlassCircle">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="blurOverlayColor">@color/glass</item>
+        <item name="android:background">@drawable/bg_glass_circle</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="GlassIcon">
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="tint">@color/ink</item>
+    </style>
+
+    <style name="OnbBar">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">5dp</item>
+        <item name="android:layout_marginEnd">5dp</item>
+        <item name="android:background">@drawable/bg_onb_bar</item>
+    </style>
+
+    <style name="OnbMonth" parent="T">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textColor">@color/onboard_text_2</item>
+    </style>
+
+    <style name="NavItem">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:background">@drawable/bg_ripple_circle</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="NavIcon">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="tint">@color/ink</item>
+    </style>
+
+    <style name="SectionRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">2dp</item>
+    </style>
+
+    <style name="SectionLink" parent="T">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:background">@drawable/bg_ripple_row</item>
+        <item name="android:textColor">@color/ink_3</item>
+        <item name="android:textFontWeight">600</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="SettingsHeader" parent="T">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textFontWeight">700</item>
+        <item name="android:textColor">@color/ink_3</item>
+    </style>
+
+    <style name="SettingsGroup">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <style name="RowIcon">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:padding">9dp</item>
+        <item name="android:background">@drawable/bg_icon_tile</item>
+        <item name="tint">@color/ink</item>
+    </style>
+</resources>
