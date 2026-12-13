@@ -1,0 +1,10 @@
+house chart-pie-slice chart-bar chart-line-up gear-six bell bell-ringing plus magnifying-glass
+caret-left caret-right caret-down caret-up arrow-left arrow-right arrow-up-right arrow-down-right dots-three
+trash pencil-simple x check check-circle lightbulb calendar-blank calendar-check credit-card clock
+trend-up trend-down envelope-simple lock-simple eye eye-slash user user-circle sign-out
+currency-circle-dollar wallet cards list-bullets funnel-simple pause play arrows-clockwise info
+shield-check sparkle receipt tag note-pencil squares-four globe lightning warning-circle piggy-bank
+hourglass seal-check compass bank device-mobile key paper-plane-tilt flask trash-simple
+film-slate music-notes briefcase cloud game-controller graduation-cap barbell newspaper shopping-bag heartbeat wrench
+spotify-logo youtube-logo amazon-logo apple-logo figma-logo notion-logo open-ai-logo google-logo windows-logo
+discord-logo dropbox-logo linkedin-logo twitch-logo github-logo google-drive-logo asterisk television-simple
