@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/logRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <eightbitlab.com.blurview.BlurTarget
+        android:id="@+id/logTarget"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg">
+
+        <ListView
+            android:id="@+id/logList"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="10dp"
+            android:overScrollMode="never"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:scrollbars="none" />
+
+        <LinearLayout
+            android:id="@+id/logEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_card_lg"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="26dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_icon_tile"
+                android:importantForAccessibility="no"
+                android:padding="16dp"
+                android:src="@drawable/ph_clock"
+                app:tint="@color/ink_2" />
+
+            <TextView
+                style="@style/T.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/activity_empty" />
+
+            <TextView
+                style="@style/T.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/activity_empty_sub" />
+        </LinearLayout>
+    </eightbitlab.com.blurview.BlurTarget>
+
+    <com.subwatch.app.ui.view.EdgeBlurLayout
+        android:id="@+id/logTopEdge"
+        android:layout_width="match_parent"
+        android:layout_height="120dp">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/logTopEdgeBlur"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.subwatch.app.ui.view.EdgeBlurLayout>
+
+    <FrameLayout
+        android:id="@+id/logTopBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/logBack"
+            style="@style/GlassCircle"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_gravity="start|center_vertical"
+            android:contentDescription="@string/back">
+
+            <ImageView
+                style="@style/GlassIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ph_arrow_left" />
+        </eightbitlab.com.blurview.BlurView>
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/logTitlePill"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_glass_pill">
+
+            <TextView
+                style="@style/T.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:text="@string/activity_history" />
+        </eightbitlab.com.blurview.BlurView>
+    </FrameLayout>
+</FrameLayout>
