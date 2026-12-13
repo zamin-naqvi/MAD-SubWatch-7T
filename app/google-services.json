@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "954049400412",
+    "firebase_url": "https://subwatch-app-70145163-default-rtdb.firebaseio.com",
+    "project_id": "subwatch-app-70145163",
+    "storage_bucket": "subwatch-app-70145163.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954049400412:android:294f5a5502765a08026099",
+        "android_client_info": {
+          "package_name": "com.subwatch.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5bZZ5vYPfZh9F6h76q7LzRH6gmeaTmSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
