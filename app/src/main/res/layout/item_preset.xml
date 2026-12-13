@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/preset"
+    android:layout_width="80dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_ripple_row"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <FrameLayout
+        android:layout_width="62dp"
+        android:layout_height="62dp">
+
+        <View
+            android:id="@+id/presetRing"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_swatch_ring"
+            android:visibility="invisible" />
+
+        <com.subwatch.app.ui.view.LogoView
+            android:id="@+id/presetLogo"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/presetName"
+        style="@style/T.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxWidth="76dp"
+        android:maxLines="1"
+        android:textColor="@color/ink_2"
+        android:textSize="12sp" />
+</LinearLayout>

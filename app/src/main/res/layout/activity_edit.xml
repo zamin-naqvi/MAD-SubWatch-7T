@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:transitionName="editor">
+
+    <eightbitlab.com.blurview.BlurTarget
+        android:id="@+id/target"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:overScrollMode="never">
+
+            <LinearLayout
+                android:id="@+id/content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp">
+
+                <FrameLayout
+                    android:id="@+id/preview"
+                    android:layout_width="match_parent"
+                    android:layout_height="196dp"
+                    android:layout_marginTop="6dp"
+                    android:padding="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:id="@+id/pLogoRing"
+                            android:layout_width="54dp"
+                            android:layout_height="54dp"
+                            android:background="@drawable/bg_circle"
+                            android:padding="4dp">
+
+                            <com.subwatch.app.ui.view.LogoView
+                                android:id="@+id/pLogo"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/pName"
+                                style="@style/T"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textFontWeight="700"
+                                android:textSize="22sp"
+                                tools:text="Netflix" />
+
+                            <TextView
+                                android:id="@+id/pPlan"
+                                style="@style/T"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textFontWeight="500"
+                                android:textSize="13sp"
+                                tools:text="Premium" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/pCycle"
+                                style="@style/T"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textFontWeight="600"
+                                android:textSize="12sp"
+                                tools:text="Monthly" />
+
+                            <TextView
+                                android:id="@+id/pPrice"
+                                style="@style/T"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:maxLines="1"
+                                android:textFontWeight="800"
+                                android:textSize="36sp"
+                                tools:text="Rs 1,100" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="4dp"
+                            android:gravity="end"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/pNextLabel"
+                                style="@style/T"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/next_payment"
+                                android:textFontWeight="600"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/pNext"
+                                style="@style/T"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:textFontWeight="700"
+                                android:textSize="15sp"
+                                tools:text="27 Feb 2026" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/presetsTitle"
+                    style="@style/T.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/popular_services" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/presets"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-20dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginEnd="-20dp"
+                    android:clipToPadding="false"
+                    android:overScrollMode="never"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp" />
+
+                <LinearLayout
+                    android:id="@+id/form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:background="@drawable/bg_card_lg"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/name" />
+
+                    <LinearLayout
+                        android:id="@+id/nameBox"
+                        style="@style/Field">
+
+                        <ImageView
+                            style="@style/FieldIcon"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ph_tag" />
+
+                        <EditText
+                            android:id="@+id/name"
+                            style="@style/FieldInput"
+                            android:hint="@string/name_sub_hint"
+                            android:imeOptions="actionNext"
+                            android:importantForAutofill="no"
+                            android:inputType="textCapWords"
+                            android:maxLength="60" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/nameError"
+                        style="@style/FieldError"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/FieldLabel"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/plan" />
+
+                            <LinearLayout
+                                android:id="@+id/planBox"
+                                style="@style/Field"
+                                android:paddingStart="16dp">
+
+                                <EditText
+                                    android:id="@+id/plan"
+                                    style="@style/FieldInput"
+                                    android:hint="@string/plan_hint"
+                                    android:imeOptions="actionNext"
+                                    android:importantForAutofill="no"
+                                    android:inputType="textCapWords"
+                                    android:maxLength="30" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/FieldLabel"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/price" />
+
+                            <LinearLayout
+                                android:id="@+id/priceBox"
+                                style="@style/Field"
+                                android:paddingStart="16dp">
+
+                                <TextView
+                                    android:id="@+id/currencyPrefix"
+                                    style="@style/T"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="6dp"
+                                    android:textColor="@color/ink_2"
+                                    android:textFontWeight="700"
+                                    android:textSize="16sp"
+                                    tools:text="Rs" />
+
+                                <EditText
+                                    android:id="@+id/price"
+                                    style="@style/FieldInput"
+                                    android:hint="@string/price_hint"
+                                    android:imeOptions="actionDone"
+                                    android:importantForAutofill="no"
+                                    android:inputType="numberDecimal"
+                                    android:maxLength="10" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/priceError"
+                        style="@style/FieldError"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/billing_cycle" />
+
+                    <com.subwatch.app.ui.view.SegmentedTabs
+                        android:id="@+id/cycle"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/start_date" />
+
+                    <LinearLayout
+                        android:id="@+id/dateBox"
+                        style="@style/Field"
+                        android:background="@drawable/bg_field"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <ImageView
+                            style="@style/FieldIcon"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ph_calendar_blank" />
+
+                        <TextView
+                            android:id="@+id/date"
+                            style="@style/T"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:textFontWeight="600"
+                            android:textSize="16sp"
+                            tools:text="12 Dec 2026" />
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_marginEnd="6dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ph_caret_down"
+                            app:tint="@color/ink_3" />
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/category" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="-18dp"
+                        android:layout_marginEnd="-18dp"
+                        android:clipToPadding="false"
+                        android:overScrollMode="never"
+                        android:paddingStart="18dp"
+                        android:paddingEnd="18dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:id="@+id/categoryChips"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal" />
+                    </HorizontalScrollView>
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/payment_method" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="-18dp"
+                        android:layout_marginEnd="-18dp"
+                        android:clipToPadding="false"
+                        android:overScrollMode="never"
+                        android:paddingStart="18dp"
+                        android:paddingEnd="18dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:id="@+id/paymentChips"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal" />
+                    </HorizontalScrollView>
+
+                    <LinearLayout
+                        android:id="@+id/last4Wrap"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/FieldLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/card_last4" />
+
+                        <LinearLayout
+                            android:id="@+id/last4Box"
+                            style="@style/Field">
+
+                            <ImageView
+                                style="@style/FieldIcon"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/ph_credit_card" />
+
+                            <EditText
+                                android:id="@+id/last4"
+                                style="@style/FieldInput"
+                                android:hint="@string/card_last4_hint"
+                                android:importantForAutofill="no"
+                                android:inputType="number"
+                                android:maxLength="4" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/color" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="-18dp"
+                        android:layout_marginEnd="-18dp"
+                        android:clipToPadding="false"
+                        android:overScrollMode="never"
+                        android:paddingStart="18dp"
+                        android:paddingEnd="18dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:id="@+id/swatches"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal" />
+                    </HorizontalScrollView>
+
+                    <LinearLayout
+                        android:id="@+id/remindRow"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:layout_marginTop="18dp"
+                        android:background="@drawable/bg_card_dim"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="14dp"
+                        android:paddingEnd="12dp">
+
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ph_bell_ringing"
+                            app:tint="@color/ink" />
+
+                        <TextView
+                            style="@style/T"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:text="@string/renewal_reminders"
+                            android:textFontWeight="600"
+                            android:textSize="15sp" />
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/remind"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:minHeight="0dp" />
+                    </LinearLayout>
+
+                    <com.subwatch.app.ui.view.SegmentedTabs
+                        android:id="@+id/remindDays"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="10dp" />
+
+                    <TextView
+                        style="@style/FieldLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/notes" />
+
+                    <LinearLayout
+                        android:id="@+id/notesBox"
+                        style="@style/Field"
+                        android:layout_height="wrap_content"
+                        android:gravity="top"
+                        android:minHeight="100dp"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="14dp">
+
+                        <EditText
+                            android:id="@+id/notes"
+                            style="@style/FieldInput"
+                            android:layout_height="wrap_content"
+                            android:gravity="top|start"
+                            android:hint="@string/notes_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="textMultiLine|textCapSentences"
+                            android:maxLength="300"
+                            android:maxLines="6"
+                            android:minLines="3"
+                            android:textFontWeight="500" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </eightbitlab.com.blurview.BlurTarget>
+
+    <com.subwatch.app.ui.view.EdgeBlurLayout
+        android:id="@+id/topEdge"
+        android:layout_width="match_parent"
+        android:layout_height="120dp">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/topEdgeBlur"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.subwatch.app.ui.view.EdgeBlurLayout>
+
+    <com.subwatch.app.ui.view.EdgeBlurLayout
+        android:id="@+id/bottomEdge"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:layout_gravity="bottom"
+        android:tag="bottom">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/bottomEdgeBlur"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.subwatch.app.ui.view.EdgeBlurLayout>
+
+    <FrameLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/closeBtn"
+            style="@style/GlassCircle"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_gravity="start|center_vertical"
+            android:contentDescription="@string/back">
+
+            <ImageView
+                style="@style/GlassIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ph_x" />
+        </eightbitlab.com.blurview.BlurView>
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/titlePill"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_glass_pill">
+
+            <TextView
+                android:id="@+id/title"
+                style="@style/T.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:text="@string/new_subscription" />
+        </eightbitlab.com.blurview.BlurView>
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/deleteBtn"
+            style="@style/GlassCircle"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_gravity="end|center_vertical"
+            android:contentDescription="@string/delete"
+            android:visibility="gone">
+
+            <ImageView
+                style="@style/GlassIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ph_trash"
+                app:tint="@color/danger" />
+        </eightbitlab.com.blurview.BlurView>
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/saveBtn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_btn_dark"
+        android:clickable="true"
+        android:focusable="true">
+
+        <LinearLayout
+            android:id="@+id/saveLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ph_check"
+                app:tint="@color/surface" />
+
+            <TextView
+                android:id="@+id/saveText"
+                style="@style/T"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="@string/save_subscription"
+                android:textColor="@color/surface"
+                android:textFontWeight="700"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/saveProgress"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/surface"
+            android:visibility="gone" />
+    </FrameLayout>
+</FrameLayout>
