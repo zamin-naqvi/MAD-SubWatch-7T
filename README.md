@@ -2,7 +2,7 @@
 
 SubWatch is an Android app that keeps all your recurring subscriptions in one place. You add Netflix, Spotify, ChatGPT or any plan you pay for, and the app shows what you spend every month, what renews next, where your money goes, and it reminds you a few days before you get charged.
 
-Built for **Mobile Application Development (CS02310)**, BS Software Engineering, Section **7T**, The University of Lahore.
+Semester project for **Mobile Application Development**, BS Software Engineering, Section **7T**, Department of Software Engineering, The University of Lahore.
 Instructor: **Muhammad Arslan**
 
 | Team member | SAP ID |
@@ -10,7 +10,7 @@ Instructor: **Muhammad Arslan**
 | Muhammad Ibrahim | 70146002 |
 | Syed Zaman Abbas | 70145163 |
 
-Repository: https://github.com/zamin-naqvi/CS02310-SubWatch-7T
+Repository: https://github.com/zamin-naqvi/MAD-SubWatch-7T
 
 ---
 
@@ -36,7 +36,7 @@ Repository: https://github.com/zamin-naqvi/CS02310-SubWatch-7T
 
 ## Main features
 
-- Animated splash screen, three page onboarding, sign up and login with Firebase Authentication, forgot password, logout.
+- Animated splash screen (the logo falls in and a wave slides up), three page onboarding, sign up and login with Firebase Authentication, forgot password, logout.
 - Home dashboard: monthly total, active plans, upcoming renewals, 12 month spending chart, smart saving tip.
 - Full CRUD on subscriptions stored in Cloud Firestore: add, view list, view details, edit, delete with a confirmation dialog.
 - 24 popular services with real logos (Netflix, Spotify, YouTube, ChatGPT, Notion and more) that fill the form in one tap.
@@ -51,19 +51,19 @@ Repository: https://github.com/zamin-naqvi/CS02310-SubWatch-7T
 
 ## Lab coverage (Lab 1 to Lab 12)
 
-| Lab | Topic | Where it is used in SubWatch |
+| Lab | Lab manual topic | Where it is used in SubWatch |
 |---|---|---|
-| 1 & 2 | Java concepts | Model classes `Subscription`, `UserProfile`, `ActivityLog.Entry` with constructors, getters and setters. `ArrayList` and `HashMap` in `SubscriptionRepository` and `Insights`. try-catch around every Firestore and Realtime Database call in `SubscriptionRepository` and `ActivityLog`. |
-| 3 | First Android app | XML layouts with `TextView`, `EditText`, `Button` style views. `findViewById` and `setOnClickListener` in `SplashActivity` and `ActivityLogActivity`. Toast messages through `Ui.toast()`. |
-| 4 | ImageView, Intent, lifecycle, wave UI | Local images (`ImageView` with the Galaxy S25 mockups on onboarding). Online avatar loaded with **Glide** in Home and Settings (`Ui.loadAvatar`). Back navigation everywhere. `onResume` in `SettingsFragment` reloads the user. Wave background at the bottom of the splash screen (`bg_wave.xml`). |
-| 5 | Splash, app icon, intent data, sign up and sign in | Animated `SplashActivity` (logo falls and grows, wave slides in). Custom adaptive `ic_launcher`. `SignupActivity` and `LoginActivity` with validation. `putExtra()` and `getStringExtra()` for the subscription id and name. |
-| 6 | Bottom navigation and fragments | `BottomNavigationView` with vector icons (`menu/bottom_nav.xml`) in `MainActivity`, loading `HomeFragment`, `SubscriptionsFragment`, `AnalyticsFragment` and `SettingsFragment` through `FragmentManager`. |
-| 7 | RecyclerView, ListView, ScrollView | `RecyclerView` with `SubscriptionAdapter` and `UpcomingAdapter` (model, adapter, ViewHolder, item clicks, `MaterialCardView` items). `ListView` with `ArrayAdapter` in Activity history. `NestedScrollView` on every long screen and form. |
-| 8 | Intent data passing and SharedPreferences | Selected subscription passed to `DetailActivity` and `EditActivity` with an Intent. `Prefs` class saves onboarding seen, last email, currency, budget, reminders and list view mode in SharedPreferences. |
-| 9 | Firebase Realtime Database | `google-services.json`, Gradle setup, INTERNET permission. `ActivityLog` writes every change to `activity/{uid}` and feedback to `feedback/{uid}`, `ActivityLogActivity` reads it with a `ValueEventListener`. |
-| 10 | Firestore setup and data | Form data from `EditText` fields saved to Firestore, read back and shown. Live updates with `addSnapshotListener()` in `SubscriptionRepository`. |
-| 11 | Firebase Authentication | Register and login with email and password, auth state check in `SplashActivity` and `MainActivity`, logout, reset password, user profile stored in `users/{uid}`. |
-| 12 | Firestore CRUD | Create, read, update and delete on `users/{uid}/subscriptions`. `AlertDialog` before every delete. Firestore query `whereEqualTo("active", ...)` for the Active and Paused tabs, `orderBy("createdAt")` for the list, plus search and sort. |
+| Lab 1, 2 | Theory and Concepts of Java | Model classes `Subscription`, `UserProfile` and `ActivityLog.Entry` with constructors, getters and setters. `ArrayList` and `HashMap` in `SubscriptionRepository` and `Insights`. Exception handling (try-catch) around every Firestore and Realtime Database call. A background `Thread` and lambda expressions in `SplashActivity`. |
+| Lab 3 | Setup Android Studio & First Android App | Standard project structure, XML layouts with `TextView`, `EditText` and `Button`, `findViewById()` and `setOnClickListener()` in `SplashActivity` and `ActivityLogActivity`, Toast messages after every action. |
+| Lab 4 | ImageView, Intent, Activity Lifecycle & Wave UI | `ImageView` with local images (Galaxy S25 mockups on onboarding) and an online profile picture loaded with **Glide**. Intent navigation with back navigation. Lifecycle: `onResume()` in `SettingsFragment` reloads the user, `onDestroy()` removes listeners. Wave UI: `wave_bottom` at the bottom of the splash screen. |
+| Lab 5 | Splash Screen, App Icon, Intent Data, SignUp & SignIn | Splash screen with animation and a `Thread` that opens the next screen. Custom `ic_launcher` icon. SignUp and SignIn screens with validation. Intent data sent with `putExtra()` and read with `getStringExtra()`. |
+| Lab 6 | Bottom Navigation Bar & Fragments | `BottomNavigationView` with vector icons (`bottom_nav_menu.xml`, `nav_color_selector.xml`) in `MainActivity`, loading `HomeFragment`, `SubscriptionsFragment`, `AnalyticsFragment` and `SettingsFragment` with the `FragmentManager`. |
+| Lab 7 | RecyclerView, ListView & ScrollView | RecyclerView with model, Adapter and ViewHolder (`SubscriptionAdapter`, `UpcomingAdapter`), item clicks and `MaterialCardView` items. ListView with an `ArrayAdapter` in Activity history. ScrollView (`NestedScrollView`) on the long forms and the detail screen. |
+| Lab 8 | Intent Data Passing & SharedPreferences | The selected subscription id and name are passed to `DetailActivity` and `EditActivity` with an Intent. The `Prefs` class saves the login session data (onboarding seen, last email) and user settings (currency, budget, reminders, list view) in SharedPreferences. |
+| Lab 9 | Firebase Realtime Database | Firebase connected with Gradle, `google-services.json` and the INTERNET permission. `ActivityLog` writes every add, edit, pause and delete to `activity/{uid}` and feedback to `feedback/{uid}`. `ActivityLogActivity` reads it with a `ValueEventListener`. |
+| Lab 10 | Firebase Firestore: Setup, Integration & Data Management | Data from the `EditText` fields is saved to Firestore, read back and shown. Live updates with `addSnapshotListener()` in `SubscriptionRepository`. Firestore security rules in `firestore.rules`. |
+| Lab 11 | Firebase Authentication: Setup, Register & Login | Register and login with email and password, input validation before the Firebase call, auth state check when the app starts, logout, reset password, user profile stored in Firestore `users/{uid}`. |
+| Lab 12 | Firebase Firestore CRUD Operations | Create, read, update and delete on `users/{uid}/subscriptions`. AlertDialog before every delete. Queries and filters: `whereEqualTo("active", ...)` for the Active and Paused tabs, `orderBy("createdAt")`, plus search and sort. |
 
 ---
 
@@ -123,7 +123,6 @@ app/src/main/java/com/subwatch/app
   ui/view/    charts, LogoView, SegmentedTabs, EdgeBlurLayout
   work/       ReminderWorker
 docs/         diagrams (draw.io files and PNG) and screenshots
-extras/       build, screenshot and diagram scripts
 ```
 
 ---
