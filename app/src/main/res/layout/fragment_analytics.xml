@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <eightbitlab.com.blurview.BlurTarget
+        android:id="@+id/target"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:overScrollMode="never">
+
+            <LinearLayout
+                android:id="@+id/content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp">
+
+                <com.subwatch.app.ui.view.SegmentedTabs
+                    android:id="@+id/period"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:layout_marginTop="6dp" />
+
+                <LinearLayout
+                    android:id="@+id/insightCard"
+                    style="@style/Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="vertical"
+                    android:paddingBottom="12dp">
+
+                    <TextView
+                        style="@style/T"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/spending_insight"
+                        android:textColor="@color/ink_2"
+                        android:textFontWeight="600"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/insightAmount"
+                        style="@style/T.Money"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:textSize="30sp"
+                        tools:text="Rs 4,250" />
+
+                    <TextView
+                        android:id="@+id/insightSub"
+                        style="@style/T.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        tools:text="Charged in December" />
+
+                    <com.subwatch.app.ui.view.LineChartView
+                        android:id="@+id/line"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/statsRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        style="@style/Card"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            style="@style/RowIcon"
+                            android:background="@drawable/bg_icon_tile"
+                            android:backgroundTint="@color/info_bg"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ph_trend_up"
+                            app:tint="@color/info" />
+
+                        <TextView
+                            android:id="@+id/yearly"
+                            style="@style/T"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:maxLines="1"
+                            android:textFontWeight="700"
+                            android:textSize="20sp"
+                            tools:text="Rs 51,000" />
+
+                        <TextView
+                            style="@style/T.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="@string/yearly_projection" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Card"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            style="@style/RowIcon"
+                            android:background="@drawable/bg_icon_tile"
+                            android:backgroundTint="@color/paused_bg"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ph_receipt"
+                            app:tint="@color/paused" />
+
+                        <TextView
+                            android:id="@+id/average"
+                            style="@style/T"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:maxLines="1"
+                            android:textFontWeight="700"
+                            android:textSize="20sp"
+                            tools:text="Rs 850" />
+
+                        <TextView
+                            style="@style/T.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="@string/avg_per_sub" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/donutCard"
+                    style="@style/Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/T.Title"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/where_money_goes" />
+
+                        <LinearLayout
+                            android:id="@+id/scopeChip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="34dp"
+                            android:background="@drawable/bg_pill_line"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="10dp">
+
+                            <TextView
+                                android:id="@+id/scopeLabel"
+                                style="@style/T"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/monthly"
+                                android:textColor="@color/ink_2"
+                                android:textFontWeight="600"
+                                android:textSize="13sp" />
+
+                            <ImageView
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:layout_marginStart="4dp"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/ph_caret_down"
+                                app:tint="@color/ink_2" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.subwatch.app.ui.view.DonutChartView
+                            android:id="@+id/donut"
+                            android:layout_width="160dp"
+                            android:layout_height="160dp" />
+
+                        <LinearLayout
+                            android:id="@+id/legend"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="20dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    style="@style/T.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/category_breakdown" />
+
+                <LinearLayout
+                    android:id="@+id/categories"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical" />
+
+                <include
+                    android:id="@+id/tip"
+                    layout="@layout/view_tip"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </eightbitlab.com.blurview.BlurTarget>
+
+    <com.subwatch.app.ui.view.EdgeBlurLayout
+        android:id="@+id/topEdge"
+        android:layout_width="match_parent"
+        android:layout_height="120dp">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/topEdgeBlur"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.subwatch.app.ui.view.EdgeBlurLayout>
+
+    <FrameLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/backBtn"
+            style="@style/GlassCircle"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_gravity="start|center_vertical"
+            android:contentDescription="@string/back">
+
+            <ImageView
+                style="@style/GlassIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ph_caret_left" />
+        </eightbitlab.com.blurview.BlurView>
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@+id/titlePill"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_glass_pill">
+
+            <TextView
+                style="@style/T.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:text="@string/nav_analytics" />
+        </eightbitlab.com.blurview.BlurView>
+    </FrameLayout>
+</FrameLayout>
