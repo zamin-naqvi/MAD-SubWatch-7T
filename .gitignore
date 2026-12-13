@@ -13,5 +13,6 @@
 *.jks
 *.keystore
 *.log
-extras/mockup/shots/nav.png
 /Submission/
+*.pdf
+/extras/
