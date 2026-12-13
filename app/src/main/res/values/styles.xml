@@ -89,6 +89,26 @@
         <item name="android:textColor">@color/surface</item>
     </style>
 
+    <style name="Btn.Real.Dark" parent="Btn.Dark">
+        <item name="backgroundTint">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="Btn.Real.Light" parent="Btn.Light">
+        <item name="backgroundTint">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
     <style name="Btn.Light">
         <item name="android:background">@drawable/bg_btn_light</item>
         <item name="android:textColor">@color/ink</item>

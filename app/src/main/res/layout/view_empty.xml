@@ -61,17 +61,17 @@
         android:gravity="center"
         android:text="@string/empty_sub" />
 
-    <TextView
+    <Button
         android:id="@+id/emptyAdd"
-        style="@style/Btn.Dark"
+        style="@style/Btn.Real.Dark"
         android:layout_width="match_parent"
         android:layout_height="54dp"
         android:layout_marginTop="20dp"
         android:text="@string/add_subscription" />
 
-    <TextView
+    <Button
         android:id="@+id/emptyDemo"
-        style="@style/Btn.Light"
+        style="@style/Btn.Real.Light"
         android:layout_width="match_parent"
         android:layout_height="54dp"
         android:layout_marginTop="10dp"
